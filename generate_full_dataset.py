@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the full causal_driven_dataset.csv for all 8 countries."""
+"""Generate the full causal_driven_dataset.csv for all 8 countries.
+
+Sample is standardized as urban women aged 18-40.
+"""
 
 import pandas as pd
 import numpy as np
@@ -19,6 +22,11 @@ countries = {
 years = list(range(2020, 2041))
 rows = []
 
+# Sample demographics: urban women 18-40
+SEX = 'Female'
+AGE_MIN = 18
+AGE_MAX = 40
+
 for country, params in countries.items():
     prev = params['base']
     for i, year in enumerate(years):
@@ -28,7 +36,6 @@ for country, params in countries.items():
             yoy_pct = 0
             cumul = 0
         else:
-            # Add slight variation
             noise = np.random.uniform(-0.003, 0.003)
             growth = params['cagr'] + noise
             demand = prev * (1 + growth)
@@ -36,7 +43,6 @@ for country, params in countries.items():
             yoy_pct = (yoy_change / prev) * 100
             cumul = ((demand / params['base']) - 1) * 100
         
-        # Drivers with realistic trajectories
         income = params['income'] + np.random.uniform(-0.3, 0.3)
         ecom = params['ecom_start'] + (i * 1.3)
         premium = params['premium_start'] + (i * 0.6)
@@ -53,9 +59,13 @@ for country, params in countries.items():
             'Urbanization_Pct': round(urban, 1),
             'Ecommerce_Pct': round(ecom, 1),
             'Premium_Share_Pct': round(premium, 1),
+            'Sex': SEX,
+            'Age_Min': AGE_MIN,
+            'Age_Max': AGE_MAX,
         })
         prev = demand
 
 df = pd.DataFrame(rows)
 df.to_csv('causal_driven_dataset.csv', index=False)
 print(f"Generated {len(df)} rows for {df['Country'].nunique()} countries")
+print(f"Columns: {list(df.columns)}")
