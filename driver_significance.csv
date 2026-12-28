@@ -1,3 +1,31 @@
 Country,Driver,Pearson_r,p_value,Significant
 USA,Income_Growth_Pct,-0.993,0.0,***
 USA,Ecommerce_Pct,0.993,0.0,***
+USA,Premium_Share_Pct,0.993,0.0,***
+South Korea,Income_Growth_Pct,-0.998,0.0,***
+South Korea,Urbanization_Pct,0.998,0.0,***
+South Korea,Ecommerce_Pct,0.998,0.0,***
+South Korea,Premium_Share_Pct,0.998,0.0,***
+Japan,Income_Growth_Pct,-0.991,0.0,***
+Japan,Urbanization_Pct,0.992,0.0,***
+Japan,Ecommerce_Pct,0.992,0.0,***
+Japan,Premium_Share_Pct,0.992,0.0,***
+China,Income_Growth_Pct,-0.998,0.0,***
+China,Urbanization_Pct,0.998,0.0,***
+China,Ecommerce_Pct,0.998,0.0,***
+China,Premium_Share_Pct,0.998,0.0,***
+India,Income_Growth_Pct,0.981,0.0,***
+India,Urbanization_Pct,0.981,0.0,***
+India,Ecommerce_Pct,0.981,0.0,***
+India,Premium_Share_Pct,0.981,0.0,***
+Indonesia,Income_Growth_Pct,0.963,0.0,***
+Indonesia,Urbanization_Pct,0.963,0.0,***
+Indonesia,Ecommerce_Pct,0.963,0.0,***
+Indonesia,Premium_Share_Pct,0.963,0.0,***
+Vietnam,Income_Growth_Pct,0.965,0.0,***
+Vietnam,Urbanization_Pct,0.965,0.0,***
+Vietnam,Ecommerce_Pct,0.965,0.0,***
+Vietnam,Premium_Share_Pct,0.965,0.0,***
+UK,Income_Growth_Pct,-0.999,0.0,***
+UK,Ecommerce_Pct,1.0,0.0,***
+UK,Premium_Share_Pct,0.999,0.0,***
