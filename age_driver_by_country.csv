@@ -1,0 +1,33 @@
+Country,Driver,Peak_Age_Band,Correlation,P_Value,Significant
+USA,Income,38-42,0.196,0.1725,No
+USA,Ecommerce,28-32,-0.217,0.1298,No
+USA,Premium,18-22,0.107,0.46,No
+USA,Urban,18-22,0.333,0.0182,Yes
+UK,Income,28-32,-0.285,0.045,Yes
+UK,Ecommerce,23-27,0.25,0.0797,No
+UK,Premium,23-27,0.19,0.1869,No
+UK,Urban,18-22,0.25,0.0797,No
+South Korea,Income,18-22,-0.308,0.0298,Yes
+South Korea,Ecommerce,23-27,-0.245,0.0864,No
+South Korea,Premium,23-27,0.287,0.0434,Yes
+South Korea,Urban,18-22,-0.263,0.0649,No
+Japan,Income,23-27,0.219,0.1268,No
+Japan,Ecommerce,18-22,0.244,0.0874,No
+Japan,Premium,33-37,-0.2,0.1628,No
+Japan,Urban,18-22,-0.131,0.364,No
+China,Income,23-27,-0.239,0.0944,No
+China,Ecommerce,38-42,0.191,0.1844,No
+China,Premium,28-32,-0.259,0.0697,No
+China,Urban,33-37,0.275,0.0529,No
+India,Income,18-22,-0.127,0.3781,No
+India,Ecommerce,28-32,-0.157,0.2757,No
+India,Premium,38-42,-0.146,0.3117,No
+India,Urban,33-37,0.258,0.0707,No
+Indonesia,Income,23-27,0.254,0.0752,No
+Indonesia,Ecommerce,18-22,-0.14,0.3321,No
+Indonesia,Premium,18-22,0.271,0.0573,No
+Indonesia,Urban,38-42,-0.281,0.0477,Yes
+Vietnam,Income,38-42,-0.169,0.2411,No
+Vietnam,Ecommerce,33-37,0.259,0.0695,No
+Vietnam,Premium,28-32,0.19,0.1865,No
+Vietnam,Urban,18-22,0.212,0.1392,No

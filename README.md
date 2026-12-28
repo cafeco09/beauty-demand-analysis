@@ -59,6 +59,9 @@ Income growth shows moderate to strong negative correlation with demand intensit
 ## Driver Significance
 `driver_significance.csv` contains Pearson correlations and p-values for each driver against demand intensity by country. Most drivers are statistically significant (p < 0.001) across countries.
 
+## Age-Band Driver Peaks
+Analysis of peak age-band correlations between demand drivers and beauty demand intensity (across USA, UK, South Korea, Japan, China, India, Indonesia, and Vietnam) shows that statistically significant associations (p < 0.05) are relatively rare and country-specific: urbanisation peaks positively in the youngest band (18–22) in the USA (r = 0.333), while income shows significant negative correlations in the UK (28–32, r = −0.285) and South Korea (18–22, r = −0.308); South Korea also exhibits a positive premium-share peak in the 23–27 band (r = 0.287), and Indonesia shows a negative urbanisation peak in the oldest band (38–42, r = −0.281). Most other driver–age combinations remain non-significant, suggesting that age-specific driver effects are selective rather than universal. Full results are in `age_driver_by_country.csv`.
+
 ## Notes
 - Data covers 2020–2040 with projections after 2025.
 - Standardized sample: urban women aged 18–40.
