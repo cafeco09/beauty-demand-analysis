@@ -1,0 +1,37 @@
+name: Generate Charts
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'causal_driven_dataset.csv'
+      - 'generate_charts.py'
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install pandas matplotlib numpy
+
+      - name: Generate charts
+        run: python generate_charts.py
+
+      - name: Commit and push charts
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add outputs/
+          git diff --staged --quiet || git commit -m "Generate charts from dataset"
+          git push
