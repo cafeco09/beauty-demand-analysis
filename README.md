@@ -20,19 +20,43 @@ USA, UK, South Korea, Japan, China, India, Indonesia, Vietnam
 - On YoY charts, income growth is rescaled ×5 for visual clarity; actual values remain in the 1–6% range.
 
 ## Charts
-Per-country charts are generated in two sets:
 
 ### Demand Intensity vs Drivers
-Shows demand intensity (left axis) against income growth, e-commerce penetration, and premium share (right axis).
-- Solid blue line: Demand Intensity
-- Dashed lines: Drivers
-- Vertical dotted line marks 2025 (historical vs projected)
+Per-country charts showing demand intensity (left axis) against income growth, e-commerce penetration, and premium share (right axis).
+
+| Country | Chart |
+|---------|-------|
+| USA | `outputs/demand_drivers/USA_demand_drivers.png` |
+| UK | `outputs/demand_drivers/UK_demand_drivers.png` |
+| South Korea | `outputs/demand_drivers/South_Korea_demand_drivers.png` |
+| Japan | `outputs/demand_drivers/Japan_demand_drivers.png` |
+| China | `outputs/demand_drivers/China_demand_drivers.png` |
+| India | `outputs/demand_drivers/India_demand_drivers.png` |
+| Indonesia | `outputs/demand_drivers/Indonesia_demand_drivers.png` |
+| Vietnam | `outputs/demand_drivers/Vietnam_demand_drivers.png` |
 
 ### YoY Demand Change vs Drivers
-Shows year-over-year percentage change in demand (left axis) against the same drivers (right axis).
-- Income growth is plotted ×5 so its variation is visible alongside higher-magnitude drivers.
+Year-over-year percentage change in demand (left axis) against the same drivers (right axis). Income growth is plotted ×5 for visibility.
 
-Charts are available in the conversation artifacts and can be regenerated from the dataset.
+| Country | Chart |
+|---------|-------|
+| USA | `outputs/yoy/USA_yoy.png` |
+| UK | `outputs/yoy/UK_yoy.png` |
+| South Korea | `outputs/yoy/South_Korea_yoy.png` |
+| Japan | `outputs/yoy/Japan_yoy.png` |
+| China | `outputs/yoy/China_yoy.png` |
+| India | `outputs/yoy/India_yoy.png` |
+| Indonesia | `outputs/yoy/Indonesia_yoy.png` |
+| Vietnam | `outputs/yoy/Vietnam_yoy.png` |
+| Combined | `outputs/yoy/combined_yoy.png` |
+
+**Chart notes**
+- Solid blue line: Demand Intensity or YoY Demand Change
+- Dashed lines: Drivers (Income Growth, E-commerce Penetration, Premium Share)
+- Vertical dotted line marks 2025 (historical vs projected)
+- Income growth is rescaled ×5 on YoY charts for readability
+
+Charts are generated from `causal_driven_dataset.csv` and available in the conversation artifacts. A generation script can be added to recreate them locally.
 
 ## Income Growth Accuracy
 `income_accuracy.csv` reports Pearson correlation, R², and MAE between real income growth and demand intensity for each country.
