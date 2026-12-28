@@ -1,0 +1,6 @@
+Year,Country,Demand_Intensity,YoY_Change,YoY_Pct,Cumul_Pct,Income_Growth_Pct,Urbanization_Pct,Ecommerce_Pct,Premium_Share_Pct
+2020,USA,420.0,0.0,0.0,0.0,1.8,83.0,22.0,38.0
+2020,South Korea,350.0,0.0,0.0,0.0,2.2,81.0,35.0,42.0
+2020,Japan,290.0,0.0,0.0,0.0,0.8,91.5,18.0,35.0
+2020,China,90.0,0.0,0.0,0.0,5.5,61.0,28.0,18.0
+2020,India,30.0,0.0,0.0,0.0,4.2,35.0,8.0,8.0
