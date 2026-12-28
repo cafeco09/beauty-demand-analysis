@@ -1,0 +1,9 @@
+Country,Pearson_r,p_value,R2,MAE,Strength
+USA,-0.654,0.0013,0.427,54.0,moderate
+UK,-0.444,0.0437,0.197,49.5,moderate
+South Korea,-0.636,0.0019,0.404,72.6,moderate
+Japan,-0.568,0.0073,0.322,18.4,moderate
+China,-0.933,0.0,0.87,18.4,strong
+India,-0.516,0.0167,0.266,37.1,moderate
+Indonesia,-0.457,0.0373,0.209,54.2,moderate
+Vietnam,-0.586,0.0053,0.343,44.1,moderate
