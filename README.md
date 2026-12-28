@@ -71,6 +71,33 @@ Looking at how strongly different factors link to beauty demand in different age
 
 (Only these five passed the usual statistical threshold; the rest did not.) Full results are in `age_driver_by_country.csv`.
 
+## Data Collection Sources
+
+### Market Size Estimates (Beauty & Personal Care)
+- **United States**: ~$125 billion (2024/2025 estimates from industry reports including Euromonitor, Statista, and IBISWorld).
+- **China**: ~$76 billion (Euromonitor, Statista).
+- **Japan**: ~$29 billion (Euromonitor, Statista).
+- **India**: ~$19 billion (Euromonitor, Statista, local industry reports).
+- **Vietnam**: ~$2.7 billion (Euromonitor, Statista).
+- **South Korea**: ~$14 billion (2025 estimate, Mordor Intelligence).
+
+### Consumer Attitudes and Perceptions
+- **INTAGE Global Viewer (2025)** via Global Market Surfer: Importance of appearance and beauty engagement rates for India (55.5% / 40.7%), Vietnam (40.9% / 28.3%), China (32.6% / 17.5%), Japan (18.0% / 3.6%), South Korea (23.2% / 7.3%), and other Asian markets.
+- **CivicScience (2024)**: U.S. adults using beauty as self-care (~40% overall, 53% of women).
+- **Gallup Korea (2020)**: ~89% of South Koreans say appearance is important in life.
+- Additional supporting surveys: YouGov, Ipsos Global Advisor (2019), AARP, and Talker Research for U.S. and cross-country attitudes.
+
+### Economic and Demographic Drivers
+- Income growth rates recalibrated to align with IMF-style real income trajectories.
+- Urbanization, e-commerce penetration, and premium share based on publicly available World Bank, Euromonitor, and Statista series (standardized for analysis).
+- Demand intensity index constructed as a standardized measure for urban women aged 18–40.
+
+### Analysis Files
+- `causal_driven_dataset.csv` — core year-by-year panel.
+- `age_driver_by_country.csv` — age-band correlations.
+- `driver_significance.csv` and `income_accuracy.csv` — statistical results.
+- Charts generated via `generate_charts.py`.
+
 ## Notes
 - Data covers 2020–2040 with projections after 2025.
 - Standardized sample: urban women aged 18–40.
